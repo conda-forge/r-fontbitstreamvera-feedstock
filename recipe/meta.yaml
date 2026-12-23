@@ -33,10 +33,9 @@ test:
 
 about:
   home: https://CRAN.R-project.org/package=fontBitstreamVera
-  license: Bitstream Vera Fonts
+  license: Bitstream-Vera
   summary: Provides fonts licensed under the 'Bitstream Vera Fonts' license for the 'fontquiver'
     package.
-  license_family: OTHER
   license_file: LICENCE
 
 extra:
